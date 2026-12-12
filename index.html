@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sarudharshini B — Aspiring Software Developer portfolio.">
+  <title>Sarudharshini B | Aspiring Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Sarudharshini home">S<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> <span id="greeting">HELLO, WELCOME</span></p>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>Sarudharshini <span>B</span></h1>
+        <h2>Aspiring <span class="accent">Software Developer</span></h2>
+        <p class="hero-description">I enjoy turning ideas into practical digital experiences through code, creativity and continuous learning.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <button class="terminal-launch-btn" onclick="focusTerm()">
+    <span>⌘</span>
+    Launch Terminal
+    <span class="arrow">↗</span>
+</button>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-line"></i> Python · Web · AI</span>
+          <span>Based in India</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract developer illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="code-purple">const</span> <span class="code-cyan">developer</span> = {</p>
+            <p><b>02</b> &nbsp;curiosity: <span class="code-green">true</span>,</p>
+            <p><b>03</b> &nbsp;learning: <span class="code-green">"always"</span>,</p>
+            <p><b>04</b> &nbsp;building: <span class="code-green">"the future"</span></p>
+            <p><b>05</b> };</p>
+            <p class="code-cursor"><b>06</b> <span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-top">{"</>"}</div>
+        <div class="floating-chip chip-bottom">✳ &nbsp; CREATE</div>
+        <div class="glow"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="role-strip container" aria-label="Choose visitor type"><div><p class="eyebrow">A QUICK START</p><h2>What brings you here?</h2></div><div class="role-options"><button class="role-button selected" data-role="recruiter">I'm a recruiter</button><button class="role-button" data-role="client">I'm a potential collaborator</button><button class="role-button" data-role="curious">Just exploring</button></div><p class="role-response" id="roleResponse" aria-live="polite">Welcome! Explore my skills, projects and learning journey.</p><p class="role-privacy-note">Choosing an option sends that visitor category to Sarudharshini by email.</p></section>
+    <section class="id-card-section container" aria-label="Developer identity card">
+      <article class="developer-id-card">
+        <div class="id-card-top"><span>DEVELOPER PROFILE / 001</span><span class="id-live"><i></i> AVAILABLE TO CONNECT</span></div>
+        <div class="id-card-main"><div class="id-avatar">S<span>.</span></div><div class="id-card-copy"><p class="eyebrow">HELLO, I'M</p><h2>Sarudharshini B.</h2><p>Aspiring Software Developer · B.E. Computer Science & Engineering</p><div class="id-tags"><span>PYTHON</span><span>WEB</span><span>AI EXPLORATION</span></div></div></div>
+        <div class="id-card-bottom"><span><b>FOCUS</b> Learn · Build · Improve</span><a href="#contact">LET'S CONNECT ↗</a></div>
+      </article>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / A LITTLE INTRODUCTION</p>
+        <h2>Curious mind.<br><span class="muted-heading">Creative approach.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">I'm a Computer Science student and aspiring software developer who loves exploring how technology can solve everyday problems.</p>
+        <div class="about-detail">
+          <p>I enjoy learning by building — from web applications to ideas involving Python and AI. I'm currently strengthening my development skills, exploring new tools and looking for opportunities to grow through meaningful projects.</p>
+          <a class="text-link" href="#contact">Have a project in mind? <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading compact-heading">
+        <p class="eyebrow">02 / EDUCATION</p>
+        <h2>My learning <span class="accent">foundation.</span></h2>
+      </div>
+      <div class="timeline"><article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-index">01</span><div><p class="card-kicker">FOUNDATION</p><h3>Computer Science & Engineering</h3><p class="muted">Building a foundation in programming, problem-solving and core computer science concepts.</p></div><span class="timeline-state">IN PROGRESS</span></article><article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-index">02</span><div><p class="card-kicker">HANDS-ON LEARNING</p><h3>Projects & Development Practice</h3><p class="muted">Applying concepts through web applications, Python projects and iterative experimentation.</p></div><span class="timeline-state">BUILDING</span></article><article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-index">03</span><div><p class="card-kicker">NEXT CHAPTER</p><h3>Growing as a Developer</h3><p class="muted">Deepening software engineering skills and exploring practical applications of AI and data.</p></div><span class="timeline-state">ONWARD ↗</span></article></div>
+      <article class="education-card">
+        <div class="edu-icon">⌘</div>
+        <div>
+          <p class="card-kicker">UNDERGRADUATE</p>
+          <h3>B.E. Computer Science and Engineering</h3>
+          <p class="muted">Building a foundation in programming, software development and computer science.</p>
+        </div>
+        <span class="edu-tag">CSE</span>
+      </article>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading compact-heading">
+        <p class="eyebrow">03 / WHAT I WORK WITH</p>
+        <h2>Tools & <span class="accent">technologies.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">Py</div><h3>Programming</h3><p>Python · C · C++</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>HTML · CSS · JavaScript · PHP</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">◎</div><h3>Data & AI</h3><p>Data Science · Machine Learning fundamentals</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">▧</div><h3>Tools</h3><p>Git · GitHub · VS Code</p></article>
+      </div>
+      <div class="galaxy-panel"><div class="galaxy-heading"><div><p class="card-kicker">CLICK A NODE TO EXPLORE</p><h3>My <span class="accent">Skill Galaxy.</span></h3></div><p class="galaxy-instruction">A constellation of tools and topics I'm learning and using.</p></div><div class="galaxy-layout"><div class="galaxy-orbit" aria-label="Interactive skill constellation"><span class="galaxy-ring ring-a"></span><span class="galaxy-ring ring-b"></span><button class="galaxy-node node-python active" data-skill="python">Py</button><button class="galaxy-node node-web" data-skill="web">&lt;/&gt;</button><button class="galaxy-node node-ai" data-skill="ai">AI</button><button class="galaxy-node node-c" data-skill="cpp">C/C++</button><button class="galaxy-node node-tools" data-skill="tools">Git</button><span class="galaxy-core">S<span>.</span></span></div><div class="galaxy-detail" aria-live="polite"><span class="detail-label">SELECTED SKILL</span><h4 id="skillTitle">Python</h4><p id="skillDescription">Using Python for programming practice, problem-solving and exploring data-focused applications.</p><span class="detail-status" id="skillStatus">PRACTICING & BUILDING</span></div></div></div>
+    </section>
+
+    <section class="section container" id="how-i-work"><div class="section-heading compact-heading"><p class="eyebrow">04 / HOW I WORK</p><h2>From idea to <span class="accent">iteration.</span></h2></div><div class="work-grid"><article><span>01</span><h3>Understand</h3><p>Clarify the goal, audience and problem before choosing a solution.</p></article><article><span>02</span><h3>Build</h3><p>Break the work into manageable steps and create a working version.</p></article><article><span>03</span><h3>Improve</h3><p>Test, learn from feedback and refine the experience.</p></article></div></section>
+    <section class="section container" id="projects">
+      <div class="section-heading compact-heading project-heading">
+        <div><p class="eyebrow">04 / SELECTED WORK</p><h2>Things I've <span class="accent">built.</span></h2></div>
+        <p class="section-aside">A few projects that reflect my curiosity and hands-on learning.</p>
+      </div>
+      <div class="project-explorer"><div><p class="card-kicker">PROJECT EXPLORER</p><p class="explorer-copy">Filter projects by the area you're interested in.</p></div><div class="project-filters" role="group" aria-label="Filter projects"><button class="filter-button active" data-filter="all" aria-pressed="true">All projects <span>03</span></button><button class="filter-button" data-filter="web" aria-pressed="false">Web <span>02</span></button><button class="filter-button" data-filter="productivity" aria-pressed="false">Productivity <span>01</span></button><button class="filter-button" data-filter="ai" aria-pressed="false">AI concepts <span>01</span></button></div></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured" data-category="productivity web">
+          <div class="project-visual visual-focus"><span class="visual-label">01 / PRODUCTIVITY</span><div class="mini-window"><div class="mini-bar"></div><div class="mini-title">FocusFlow<span>✳</span></div><div class="mini-progress"><i></i></div><div class="mini-blocks"><i></i><i></i><i></i></div></div></div>
+          <div class="project-info"><div><span class="project-type">PERSONAL PROJECT</span><h3>FocusFlow</h3><p>A smart study planner concept with focus timers, goals and progress tracking.</p></div><button class="project-arrow project-details-toggle" aria-label="Show FocusFlow details" aria-expanded="false">＋</button></div><div class="project-extra"><p><b>What it explores:</b> planning study sessions, maintaining focus and visualizing progress. <b>My focus:</b> connecting a clean interface with practical productivity features.</p></div>
+          <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span></div>
+        </article>
+        <article class="project-card" data-category="web">
+          <div class="project-visual visual-quiz"><span class="visual-label">02 / WEB APPLICATION</span><div class="quiz-symbol">?</div><div class="quiz-lines"><i></i><i></i><i></i></div></div>
+          <div class="project-info"><div><span class="project-type">WEB DEVELOPMENT</span><h3>Quiz Application</h3><p>An interactive quiz experience with timed questions and score tracking.</p></div><button class="project-arrow project-details-toggle" aria-label="Show Quiz Application details" aria-expanded="false">＋</button></div><div class="project-extra"><p><b>What it explores:</b> quiz flow, countdown timer, score handling and a simple database-backed structure.</p></div>
+          <div class="tag-row"><span>PHP</span><span>MySQL</span><span>CSS</span></div>
+        </article>
+        <article class="project-card" data-category="ai">
+          <div class="project-visual visual-plant"><span class="visual-label">03 / AI CONCEPT</span><div class="plant-art">✿</div><div class="plant-caption">VIRTUAL PLANT CARE</div></div>
+          <div class="project-info"><div><span class="project-type">EXPLORATION</span><h3>Virtual Plant Care Assistant</h3><p>A project concept exploring helpful, technology-assisted plant care.</p></div><button class="project-arrow project-details-toggle" aria-label="Show Virtual Plant Care details" aria-expanded="false">＋</button></div><div class="project-extra"><p><b>What it explores:</b> using digital guidance and intelligent features to make plant care easier to understand.</p></div>
+          <div class="tag-row"><span>Python</span><span>AI Concepts</span></div>
+        </article>
+      </div>
+      <p class="project-note">Project descriptions are brief portfolio summaries. Add repository links when you are ready to publish each project.</p>
+    </section>
+
+    <section class="terminal-section container" id="terminal"><div class="terminal-heading"><div><p class="eyebrow">A DEVELOPER'S CORNER</p><h2>Explore via <span class="accent">terminal.</span></h2></div><span class="terminal-hint">Try: help · matrix · coffee · surprise</span></div><div class="terminal-window"><div class="terminal-bar"><div class="terminal-dots"><i></i><i></i><i></i></div><span>sarudharshini@portfolio: ~</span><button id="terminalClear" aria-label="Clear terminal">CLEAR</button></div><div class="terminal-output" id="terminalOutput" aria-live="polite"><p>Welcome to Sarudharshini's portfolio terminal. Type <b>help</b> to see commands. Try <b>matrix</b>, <b>coffee</b> or <b>surprise</b> for hidden extras.</p></div><form class="terminal-form" id="terminalForm"><label for="terminalInput">visitor@portfolio ~ $</label><input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command..." aria-label="Terminal command"><button type="submit">RUN ↵</button></form></div><p class="terminal-footnote">Keyboard shortcut: Ctrl/⌘ + K to focus the terminal · Esc to leave it.</p></section>
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">05 / LET'S CONNECT</p>
+        <h2>Have an idea?<br><span>Let's build it.</span></h2>
+        <p class="contact-copy">I'm open to connecting, learning and exploring opportunities in software development.</p>
+        <div class="contact-actions">
+          <!-- Replace the placeholder email and profile URLs before publishing. -->
+          <a class="button button-primary" href="mailto:sarudharshinib@gmail.com">Send an email <span>↗</span></a>
+          <a class="button button-secondary" href="https://github.com/S-doll07/Codo_Task1_portfolio.git" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/sarudharshini-b-b45ba3329/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a class="logo" href="#home">S<span>.</span></a>
+    <p>Designed & built by Sarudharshini B</p>
+    <button class="recruiter-print" id="printMode">Recruiter mode / Print ↗</button><a href="#home" class="back-top">BACK TO TOP ↑</a>
+    <p class="copyright">© <span id="year"></span> · All rights reserved.</p>
+  </footer>
+  <div class="shortcut-hint"><kbd>/</kbd> terminal · <kbd>?</kbd> shortcuts</div><dialog class="shortcut-dialog" id="shortcutDialog"><div class="dialog-top"><p class="eyebrow">KEYBOARD SHORTCUTS</p><button id="closeDialog" aria-label="Close shortcuts">×</button></div><h2>Quick navigation.</h2><p><kbd>/</kbd> Focus terminal</p><p><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>K</kbd> Focus terminal</p><p><kbd>?</kbd> Show this shortcut guide</p><p><kbd>Esc</kbd> Close dialog</p></dialog>
+  <div class="easter-toast" id="easterToast" role="status" aria-live="polite"></div>
+</body>
+</html>
